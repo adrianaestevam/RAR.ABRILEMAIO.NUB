@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apresentação RAR - Coordenação - AESI</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+body {
+font-family: 'Open Sans', sans-serif;
+background-color: #f8fafc;
+}
+h1, h2, h3, .font-poppins {
+font-family: 'Poppins', sans-serif;
+}
+.tab-active {
+border-bottom: 3px solid #fbbf24;
+color: #fbbf24;
+}
+.content-section {
+display: none;
+}
+.content-section.active {
+display: block;
+animation: fadeIn 0.4s ease-out;
+}
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(8px); }
+to { opacity: 1; transform: translateY(0); }
+}
+.stat-card {
+transition: transform 0.2s;
+}
+.stat-card:hover {
+transform: translateY(-2px);
+}
+.arrow-up { color: #10b981; } /* Green */
+.arrow-down { color: #ef4444; } /* Red */
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+ 
+<!-- Cabeçalho -->
+<header class="bg-[#003366] text-white sticky top-0 z-50 shadow-xl">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex-shrink-0 flex items-center gap-3">
+<i class="fa-solid fa-chart-line text-yellow-400 text-2xl"></i>
+<span class="font-poppins font-bold text-lg tracking-tight uppercase">DADOS RAR - COORDENAÇÃO - AESI</span>
+</div>
+<nav class="hidden md:flex space-x-6 h-full items-center text-xs font-semibold uppercase tracking-wider">
+<button onclick="showSection('abril')" class="nav-btn tab-active px-2 py-7 transition-all" id="btn-abril">Abril 2026</button>
+<button onclick="showSection('maio')" class="nav-btn px-2 py-7 transition-all" id="btn-maio">Maio 2026</button>
+</nav>
+</div>
+</div>
+</header>
+ 
+<main class="flex-grow">
+ 
+<!-- SECÇÃO: ABRIL 2026 -->
+<section id="abril" class="content-section active">
+<div class="bg-[#004080] text-white py-16">
+<div class="max-w-7xl mx-auto px-4 text-center md:text-left">
+<h2 class="text-4xl font-bold mb-2">Coordenação - AESI - Abril 2026</h2>
+<p class="text-blue-100 flex items-center justify-center md:justify-start gap-2 text-lg">
+<i class="fa-solid fa-user-tie"></i> Coordenador(a): Adriana Estevam
+</p>
+</div>
+</div>
+ 
+<div class="max-w-7xl mx-auto px-4 py-12 space-y-8">
+<!-- 1. DADOS GERAIS E RENTABILIDADE -->
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-blue-600 pl-3">1. Dados Gerais e Rentabilidade</h3>
+ 
+<div class="grid md:grid-cols-3 gap-6 mb-6">
+<!-- Fevereiro -->
+<div class="bg-slate-100 p-6 rounded-2xl shadow-sm border border-slate-200">
+<h4 class="font-bold text-slate-700 text-lg mb-4">Fevereiro</h4>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between"><span>Rec. Bruta:</span> <span class="font-bold">R$ 1,53 milhão</span></div>
+<div class="flex justify-between"><span>Rec. Líquida:</span> <span class="font-bold">R$ 1.303.137,55</span></div>
+<div class="flex justify-between"><span>Custo Oper.:</span> <span class="font-bold text-red-600">R$ 315.103,81</span></div>
+<div class="flex justify-between"><span>Result. Final:</span> <span class="font-bold text-green-600">R$ 988.033,74 [POSITIVO]</span></div>
+<div class="flex justify-between border-t pt-1 mt-1"><span>Margem:</span> <span class="font-bold text-blue-600">76%</span></div>
+</div>
+</div>
+ 
+<!-- Março -->
+<div class="bg-slate-100 p-6 rounded-2xl shadow-sm border border-slate-200">
+<h4 class="font-bold text-slate-700 text-lg mb-4">Março</h4>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between"><span>Rec. Bruta:</span> <span class="font-bold">R$ 503.347,00</span></div>
+<div class="flex justify-between"><span>Rec. Líquida:</span> <span class="font-bold">R$ 427.844,95</span></div>
+<div class="flex justify-between"><span>Custo Oper.:</span> <span class="font-bold text-red-600">R$ 397.267,08</span></div>
+<div class="flex justify-between"><span>Result. Final:</span> <span class="font-bold text-green-600">R$ 30.577,87 [POSITIVO]</span></div>
+<div class="flex justify-between border-t pt-1 mt-1"><span>Margem:</span> <span class="font-bold text-blue-600">7%</span></div>
+</div>
+</div>
+
+<!-- Abril -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-blue-600 stat-card">
+<h4 class="font-bold text-blue-900 text-lg mb-4">Abril</h4>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between items-center border-b pb-1">
+<span class="text-gray-500 uppercase font-bold text-xs">Receita Bruta</span>
+<span class="font-bold text-gray-800">R$ 520.870,00</span>
+</div>
+<div class="flex justify-between items-center border-b pb-1">
+<span class="text-gray-500 uppercase font-bold text-xs">Receita Líquida</span>
+<span class="font-bold text-gray-800">R$ 442.739,50</span>
+</div>
+<div class="flex justify-between items-center border-b pb-1">
+<span class="text-gray-500 uppercase font-bold text-xs">Custo Operacional</span>
+<span class="font-bold text-red-500">R$ 401.612,97</span>
+</div>
+<div class="flex justify-between items-center border-b pb-1">
+<span class="text-gray-500 uppercase font-bold text-xs">Resultado Final</span>
+<span class="font-bold text-green-500">R$ 41.126,53 [POSITIVO]</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-gray-500 uppercase font-bold text-xs">Margem de Lucro</span>
+<span class="font-bold text-blue-600 text-lg">9,3%</span>
+</div>
+</div>
+</div>
+</div>
+ 
+<!-- Análise -->
+<div class="bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-400">
+<h4 class="font-bold text-blue-900 mb-2">Análise do Coordenador:</h4>
+<p class="text-sm text-gray-700 leading-relaxed text-justify mb-2">
+Observa-se uma leve melhora na margem de lucro de março para abril. Nesse período, merece destaque a redução expressiva da folha de correspondentes, que apresentou diminuição aproximada de R$ 30 mil, encerrando o mês em torno de R$ 54 mil. Trata-se de um resultado positivo dentro das medidas de controle e otimização de custos que vêm sendo implementadas na operação.
+</p>
+<p class="text-sm text-gray-700 leading-relaxed text-justify mb-2">
+Apesar disso, o reflexo dessa redução ainda não foi percebido de forma mais significativa na margem final, principalmente porque a receita líquida apurada no mês de abril (correspondente ao faturamento de fevereiro, em razão do fluxo de pagamento D+60 do cliente) permaneceu abaixo do patamar considerado ideal para a sustentabilidade da carteira, fechando em aproximadamente R$ 442 mil.
+</p>
+<p class="text-sm text-gray-700 leading-relaxed text-justify mb-2">
+Hoje, entendemos que a operação alcança uma margem mais saudável e aderente à meta de rentabilidade com faturamentos na faixa entre R$ 650 mil e R$ 700 mil.
+</p>
+<p class="text-sm text-gray-700 leading-relaxed text-justify mb-2">
+Por outro lado, o cenário projetado para os próximos meses é bastante positivo. Além do avanço do plano de ação de rentabilidade atualmente em curso na área, os próximos faturamentos já demonstram uma recuperação importante da receita, o que tende a gerar reflexos diretos e mais expressivos na margem operacional da carteira.
+</p>
+<div class="mt-4 bg-white/60 p-4 rounded text-sm text-gray-800">
+<strong>Próximos faturamentos previstos:</strong>
+<ul class="list-disc pl-5 mt-2 space-y-1">
+<li>Março: R$ 608 mil — reflexo financeiro em maio;</li>
+<li>Abril: R$ 704 mil — reflexo financeiro em junho;</li>
+<li>Maio: R$ 740 mil — reflexo financeiro em julho.</li>
+</ul>
+</div>
+</div>
+</div>
+ 
+<!-- 2. METAS CLIENTE -->
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-yellow-400 pl-3">2. Metas Cliente <span class="block text-lg font-normal text-gray-600 mt-1">Indicadores de Performance - Desempenho por Região</span></h3>
+ 
+<div class="grid md:grid-cols-3 gap-6 mb-6">
+<!-- Nordeste -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+<div class="bg-slate-800 text-white py-2 px-4 rounded-lg mb-4 text-center font-bold">NORDESTE</div>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Êxito:</span>
+<span class="font-bold">88% <span class="text-xs text-gray-400 font-normal">(Meta: 84%)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>TKM:</span>
+<span class="font-bold">R$ 638,00 <span class="text-xs text-gray-400 font-normal">(Meta: R$ 1374)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Acordo:</span>
+<span class="font-bold">0% <span class="text-xs text-gray-400 font-normal">(Meta: 7%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Encerramento:</span>
+<span class="font-bold text-right">826</span>
+</li>
+</ul>
+<div class="mt-4 bg-gray-50 p-3 rounded-lg text-xs space-y-1">
+<p><strong>Ranking Operacional do mês:</strong> 2º Lugar (temos 2 prestadores)</p>
+<p><strong>Ranking Performance do mês:</strong> 2º lugar</p>
+<p><strong>Ranking geral da região:</strong> 2º lugar</p>
+</div>
+</div>
+ 
+<!-- Norte -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+<div class="bg-slate-800 text-white py-2 px-4 rounded-lg mb-4 text-center font-bold">NORTE</div>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Êxito:</span>
+<span class="font-bold">93% <span class="text-xs text-gray-400 font-normal">(Meta: 92%)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>TKM:</span>
+<span class="font-bold">R$ 534,00 <span class="text-xs text-gray-400 font-normal">(Meta: R$ 420,00)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Acordo:</span>
+<span class="font-bold">0% <span class="text-xs text-gray-400 font-normal">(Meta: 6%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Encerramento:</span>
+<span class="font-bold text-right">198</span>
+</li>
+</ul>
+<div class="mt-4 bg-gray-50 p-3 rounded-lg text-xs space-y-1">
+<p><strong>Ranking Operacional:</strong> 2º Lugar (temos 3 prestadores)</p>
+<p><strong>Ranking Performance do mês:</strong> 2º lugar</p>
+<p><strong>Ranking geral da região:</strong> 2º lugar</p>
+</div>
+</div>
+ 
+<!-- Sudeste -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+<div class="bg-slate-800 text-white py-2 px-4 rounded-lg mb-4 text-center font-bold">SUDESTE</div>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Êxito:</span>
+<span class="font-bold">85% <span class="text-xs text-gray-400 font-normal">(Meta: 80%)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>TKM:</span>
+<span class="font-bold">R$ 678,00 <span class="text-xs text-gray-400 font-normal">(Meta: R$ 1925)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Acordo:</span>
+<span class="font-bold">0% <span class="text-xs text-gray-400 font-normal">(Meta: 7%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Encerramento:</span>
+<span class="font-bold text-right">614</span>
+</li>
+</ul>
+<div class="mt-4 bg-gray-50 p-3 rounded-lg text-xs space-y-1">
+<p><strong>Ranking Operacional:</strong> 2º Lugar (temos 3 prestadores)</p>
+<p><strong>Ranking Performance do mês:</strong> 1º lugar</p>
+<p><strong>Ranking geral da região:</strong> 1º lugar</p>
+</div>
+</div>
+</div>
+ 
+<div class="bg-yellow-50 p-5 rounded-2xl border border-yellow-200 text-sm text-gray-800">
+<h4 class="font-bold mb-2">Obs:</h4>
+<ul class="list-none space-y-2">
+<li><strong>(i)</strong> Número total de encerramentos em abril: 1638</li>
+<li><strong>(ii)</strong> Abril 2026: No ranking do mês, ficamos em 5º lugar operacional e 1º lugar performance;</li>
+<li><strong>(iii)</strong> No acumulado do ano de 2026: 7º lugar operacional e 3º lugar performance;</li>
+</ul>
+</div>
+ 
+<!-- INDICADORES OPERACIONAIS -->
+<div class="mt-8">
+<h3 class="text-xl font-bold text-gray-800 mb-4 border-l-4 border-indigo-500 pl-3">Indicadores Operacionais</h3>
+<div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-xs text-left">
+<thead class="bg-slate-50 text-gray-600 font-bold border-b border-gray-200">
+<tr>
+<th class="px-3 py-3">Process Stage (Etapa)</th>
+<th class="px-3 py-3">ID KPI (Identificador)</th>
+<th class="px-2 py-3 text-center">Value</th>
+<th class="px-2 py-3 text-center">Target</th>
+<th class="px-2 py-3 text-center">Score</th>
+<th class="px-2 py-3 text-center">Score Band</th>
+<th class="px-2 py-3 text-center">Score * Weighted KPI</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-100">
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">closure rate</td>
+<td class="px-3 py-2 text-gray-600 align-top">closure Rate (taxa de encerramento)</td>
+<td class="px-2 py-2 text-center align-top">78,0%</td>
+<td class="px-2 py-2 text-center align-top">69,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">1.000</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-purple-600 shadow-sm" title="Purple (Roxo)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">200</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">intake (cadastro)</td>
+<td class="px-3 py-2 text-gray-600 align-top">judicial_secrecy_lawsuit_acceptance</td>
+<td class="px-2 py-2 text-center align-top">100,0%</td>
+<td class="px-2 py-2 text-center align-top">100,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">1.000</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-purple-600 shadow-sm" title="Purple (Roxo)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">100</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">intake (cadastro)</td>
+<td class="px-3 py-2 text-gray-600 align-top">lawsuit_acceptance (aceite de ação)</td>
+<td class="px-2 py-2 text-center align-top">13,1%</td>
+<td class="px-2 py-2 text-center align-top">95,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Red (Vermelho)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">payment (pagamento)</td>
+<td class="px-3 py-2 text-gray-600 align-top">refused_payment (pagamento recusado)</td>
+<td class="px-2 py-2 text-center align-top">43,1%</td>
+<td class="px-2 py-2 text-center align-top">95,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Red (Vermelho)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">payment (pagamento)</td>
+<td class="px-3 py-2 text-gray-600 align-top">reopening_payment (reabertura de pagto)</td>
+<td class="px-2 py-2 text-center align-top">40,2%</td>
+<td class="px-2 py-2 text-center align-top">95,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Red (Vermelho)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">settlement (acordo)</td>
+<td class="px-3 py-2 text-gray-600 align-top">post_settlement_status (status pós-acordo)</td>
+<td class="px-2 py-2 text-center align-top">75,0%</td>
+<td class="px-2 py-2 text-center align-top">95,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Red (Vermelho)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">settlement (acordo)</td>
+<td class="px-3 py-2 text-gray-600 align-top">settlement_negotiation (negociação acordo)</td>
+<td class="px-2 py-2 text-center align-top">42,2%</td>
+<td class="px-2 py-2 text-center align-top">95,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Red (Vermelho)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">strategy (estratégia)</td>
+<td class="px-3 py-2 text-gray-600 align-top">external_lawfirm_strategy</td>
+<td class="px-2 py-2 text-center align-top">78,2%</td>
+<td class="px-2 py-2 text-center align-top">95,0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Red (Vermelho)"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+</tbody>
+<tfoot class="bg-slate-100 font-bold text-gray-800 border-t-2 border-gray-200">
+<tr>
+<td class="px-3 py-3 uppercase" colspan="2">Total</td>
+<td class="px-2 py-3 text-center">58,7%</td>
+<td class="px-2 py-3 text-center">92,4%</td>
+<td class="px-2 py-3 text-center text-blue-700">250</td>
+<td class="px-2 py-3 text-center"></td>
+<td class="px-2 py-3 text-center text-blue-700">37,5</td>
+</tr>
+</tfoot>
+</table>
+</div>
+<div class="bg-indigo-50 p-5 border-t border-indigo-100 flex flex-col sm:flex-row justify-around items-center text-indigo-900 font-bold gap-2">
+<div class="flex items-center gap-2"><i class="fa-solid fa-trophy text-yellow-500"></i> Ranking operacional: <span class="text-xl">5º lugar</span></div>
+<div class="flex items-center gap-2"><i class="fa-solid fa-star text-indigo-500"></i> Score: <span class="text-xl">250</span></div>
+</div>
+</div>
+</div>
+</div>
+ 
+<!-- 3 E 4. OUTROS INDICADORES -->
+<div class="grid md:grid-cols-2 gap-6">
+<!-- Qualidade e Risco -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-red-500">
+<h3 class="font-bold text-lg mb-4 text-gray-800">3. Qualidade e Risco</h3>
+ 
+<div class="mb-4">
+<h4 class="text-xs font-bold uppercase text-gray-500 border-b pb-1 mb-2">Prejuízos Processuais / Operacionais</h4>
+<p class="text-sm"><span class="font-semibold text-gray-600">Ocorrências:</span> não tivemos</p>
+</div>
+ 
+<div class="mb-4">
+<h4 class="text-xs font-bold uppercase text-gray-500 border-b pb-1 mb-2">Pagamentos Recebidos Em Atraso</h4>
+<p class="text-sm"><span class="font-semibold text-gray-600">Quantidade:</span> não tivemos</p>
+</div>
+</div>
+ 
+<!-- Gestão e Pessoas -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-purple-500">
+<h3 class="font-bold text-lg mb-4 text-gray-800">4. Gestão da Operação e Pessoas</h3>
+ 
+<div>
+<h4 class="text-xs font-bold uppercase text-gray-500 border-b pb-1 mb-2">Progressões</h4>
+<ul class="space-y-3">
+<li class="bg-purple-50 p-2 rounded text-sm">
+<span class="block font-bold text-purple-900">Advogado: CLMR</span>
+<span class="block text-purple-700">Nível: JR 4</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+ 
+</div>
+</section>
+
+<!-- SECÇÃO: MAIO 2026 -->
+<section id="maio" class="content-section">
+<div class="bg-[#004080] text-white py-16">
+<div class="max-w-7xl mx-auto px-4 text-center md:text-left">
+<h2 class="text-4xl font-bold mb-2">Coordenação - AESI - Maio 2026</h2>
+<p class="text-blue-100 flex items-center justify-center md:justify-start gap-2 text-lg">
+<i class="fa-solid fa-user-tie"></i> Coordenador(a): Adriana Estevam
+</p>
+</div>
+</div>
+ 
+<div class="max-w-7xl mx-auto px-4 py-12 space-y-8">
+<!-- 1. DADOS GERAIS E RENTABILIDADE -->
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-blue-600 pl-3">1. Dados Gerais e Rentabilidade</h3>
+ 
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+<!-- Fevereiro -->
+<div class="bg-slate-100 p-4 rounded-2xl shadow-sm border border-slate-200">
+<h4 class="font-bold text-slate-700 text-base mb-3">Fevereiro</h4>
+<div class="space-y-1.5 text-xs">
+<div class="flex justify-between"><span>Rec. Bruta:</span> <span class="font-bold">R$ 1,53 milhão</span></div>
+<div class="flex justify-between"><span>Rec. Líquida:</span> <span class="font-bold">R$ 1.303.137,55</span></div>
+<div class="flex justify-between"><span>Custo Oper.:</span> <span class="font-bold text-red-600">R$ 315.103,81</span></div>
+<div class="flex justify-between"><span>Result. Final:</span> <span class="font-bold text-green-600">R$ 988.033,74</span></div>
+<div class="flex justify-between border-t pt-1 mt-1"><span>Margem:</span> <span class="font-bold text-blue-600">76%</span></div>
+</div>
+</div>
+ 
+<!-- Março -->
+<div class="bg-slate-100 p-4 rounded-2xl shadow-sm border border-slate-200">
+<h4 class="font-bold text-slate-700 text-base mb-3">Março</h4>
+<div class="space-y-1.5 text-xs">
+<div class="flex justify-between"><span>Rec. Bruta:</span> <span class="font-bold">R$ 503.347,00</span></div>
+<div class="flex justify-between"><span>Rec. Líquida:</span> <span class="font-bold">R$ 427.844,95</span></div>
+<div class="flex justify-between"><span>Custo Oper.:</span> <span class="font-bold text-red-600">R$ 397.267,08</span></div>
+<div class="flex justify-between"><span>Result. Final:</span> <span class="font-bold text-green-600">R$ 30.577,87</span></div>
+<div class="flex justify-between border-t pt-1 mt-1"><span>Margem:</span> <span class="font-bold text-blue-600">7%</span></div>
+</div>
+</div>
+
+<!-- Abril -->
+<div class="bg-slate-100 p-4 rounded-2xl shadow-sm border border-slate-200">
+<h4 class="font-bold text-slate-700 text-base mb-3">Abril</h4>
+<div class="space-y-1.5 text-xs">
+<div class="flex justify-between"><span>Rec. Bruta:</span> <span class="font-bold">R$ 520.870,00</span></div>
+<div class="flex justify-between"><span>Rec. Líquida:</span> <span class="font-bold">R$ 442.739,50</span></div>
+<div class="flex justify-between"><span>Custo Oper.:</span> <span class="font-bold text-red-600">R$ 401.612,97</span></div>
+<div class="flex justify-between"><span>Result. Final:</span> <span class="font-bold text-green-600">R$ 41.126,53</span></div>
+<div class="flex justify-between border-t pt-1 mt-1"><span>Margem:</span> <span class="font-bold text-blue-600">9,3%</span></div>
+</div>
+</div>
+
+<!-- Maio -->
+<div class="bg-white p-4 rounded-2xl shadow-sm border-b-4 border-blue-600 stat-card">
+<h4 class="font-bold text-blue-900 text-base mb-3">Maio</h4>
+<div class="space-y-1.5 text-xs">
+<div class="flex justify-between border-b pb-1">
+<span class="text-gray-500 uppercase font-bold">Rec. Bruta</span>
+<span class="font-bold text-gray-800">R$ 0,00</span>
+</div>
+<div class="flex flex-col border-b pb-1">
+<div class="flex justify-between">
+<span class="text-gray-500 uppercase font-bold">Rec. Líquida</span>
+<span class="font-bold text-gray-800">R$ 0,00</span>
+</div>
+<span class="text-[9px] text-gray-400 mt-0.5 text-right">(pgto dia 01/06)</span>
+</div>
+<div class="flex justify-between border-b pb-1">
+<span class="text-gray-500 uppercase font-bold">Custo Oper.</span>
+<span class="font-bold text-red-500">R$ 457.030,06</span>
+</div>
+<div class="flex justify-between border-b pb-1">
+<span class="text-gray-500 uppercase font-bold">Res. Final</span>
+<span class="font-bold text-red-600">R$ -457.030,06</span>
+</div>
+<div class="flex justify-between pt-1">
+<span class="text-gray-500 uppercase font-bold">Margem</span>
+<span class="font-bold text-red-600 text-sm">-100%</span>
+</div>
+</div>
+</div>
+</div>
+ 
+<!-- Análise -->
+<div class="bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-400">
+<h4 class="font-bold text-blue-900 mb-2">Análise do Coordenador:</h4>
+<p class="text-sm text-gray-700 leading-relaxed text-justify mb-4">
+No mês de maio, o custo operacional não apresentou a redução inicialmente esperada, principalmente porque a folha de correspondentes voltou ao patamar aproximado de R$ 90 mil. Esse aumento ocorreu em razão do crescimento expressivo do volume de audiências, especialmente das presenciais, que possuem custo mais elevado no contrato de correspondentes.
+</p>
+
+<div class="grid md:grid-cols-2 gap-4 mb-4">
+<div class="bg-white p-3 rounded shadow-sm text-sm border border-gray-200">
+<h5 class="font-bold text-gray-800 border-b pb-1 mb-2">Cenário Comparativo: Abril</h5>
+<ul class="space-y-1 text-gray-600">
+<li class="flex justify-between"><span>187 audiências presenciais</span> <span class="font-semibold">R$ 31.250,00</span></li>
+<li class="flex justify-between"><span>581 audiências virtuais</span> <span class="font-semibold">R$ 23.540,00</span></li>
+<li class="flex justify-between font-bold text-gray-800 border-t pt-1 mt-1"><span>Total: 768 audiências</span> <span>R$ 54.790,00</span></li>
+</ul>
+</div>
+<div class="bg-white p-3 rounded shadow-sm text-sm border border-gray-200">
+<h5 class="font-bold text-gray-800 border-b pb-1 mb-2">Cenário Comparativo: Maio</h5>
+<ul class="space-y-1 text-gray-600">
+<li class="flex justify-between"><span>342 audiências presenciais</span> <span class="font-semibold">R$ 57.960,00</span></li>
+<li class="flex justify-between"><span>788 audiências virtuais</span> <span class="font-semibold">R$ 31.910,00</span></li>
+<li class="flex justify-between font-bold text-gray-800 border-t pt-1 mt-1"><span>Total: 1.130 audiências</span> <span>R$ 89.870,00</span></li>
+</ul>
+</div>
+</div>
+
+<p class="text-sm text-gray-700 leading-relaxed text-justify mb-2">
+Em termos percentuais, o volume total de audiências aumentou aproximadamente 47% de abril para maio. O principal impacto veio das audiências presenciais, que registraram crescimento aproximado de 83%, enquanto as audiências virtuais apresentaram aumento de 36%.
+</p>
+<p class="text-sm text-gray-700 leading-relaxed text-justify">
+Para os próximos meses, considerando o faturamento projetado na faixa de R$ 700 mil e a expectativa de redução gradual do custo operacional decorrente do plano de ação de rentabilidade atualmente em curso, a perspectiva é de recuperação da margem e alcance do patamar necessário para a sustentabilidade da carteira.
+</p>
+</div>
+</div>
+ 
+<!-- 2. METAS CLIENTE -->
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-yellow-400 pl-3">2. Metas Cliente <span class="block text-lg font-normal text-gray-600 mt-1">Indicadores de Performance - Desempenho por Região</span></h3>
+ 
+<div class="grid md:grid-cols-3 gap-6 mb-6">
+<!-- Nordeste -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+<div class="bg-slate-800 text-white py-2 px-4 rounded-lg mb-4 text-center font-bold">NORDESTE</div>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Êxito:</span>
+<span class="font-bold">78% <span class="text-xs text-gray-400 font-normal">(Meta: 83%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>TKM:</span>
+<span class="font-bold">R$ 1193 <span class="text-xs text-gray-400 font-normal">(Meta: R$ 1304)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Acordo:</span>
+<span class="font-bold">1% <span class="text-xs text-gray-400 font-normal">(Meta: 7%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Encerramento:</span>
+<span class="font-bold text-right">901</span>
+</li>
+</ul>
+<div class="mt-4 bg-gray-50 p-3 rounded-lg text-xs space-y-1">
+<p><strong>Ranking Operacional do mês:</strong> 2º Lugar</p>
+<p><strong>Ranking Performance do mês:</strong> 2º lugar</p>
+<p><strong>Ranking geral da região:</strong> 2º lugar</p>
+</div>
+</div>
+ 
+<!-- Norte -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+<div class="bg-slate-800 text-white py-2 px-4 rounded-lg mb-4 text-center font-bold">NORTE</div>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Êxito:</span>
+<span class="font-bold">84% <span class="text-xs text-gray-400 font-normal">(Meta: 88%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>TKM:</span>
+<span class="font-bold">R$ 1410 <span class="text-xs text-gray-400 font-normal">(Meta: R$ 539,00)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Acordo:</span>
+<span class="font-bold">2% <span class="text-xs text-gray-400 font-normal">(Meta: 6%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Encerramento:</span>
+<span class="font-bold text-right">132</span>
+</li>
+</ul>
+<div class="mt-4 bg-gray-50 p-3 rounded-lg text-xs space-y-1">
+<p><strong>Ranking Operacional:</strong> 3º Lugar</p>
+<p><strong>Ranking Performance do mês:</strong> 3º lugar</p>
+<p><strong>Ranking geral da região:</strong> 3º lugar</p>
+</div>
+</div>
+ 
+<!-- Sudeste -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+<div class="bg-slate-800 text-white py-2 px-4 rounded-lg mb-4 text-center font-bold">SUDESTE</div>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Êxito:</span>
+<span class="font-bold">86% <span class="text-xs text-gray-400 font-normal">(Meta: 80%)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>TKM:</span>
+<span class="font-bold">R$ 1979 <span class="text-xs text-gray-400 font-normal">(Meta: R$ 631)</span> <i class="fa-solid fa-arrow-up arrow-up"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Acordo:</span>
+<span class="font-bold">1% <span class="text-xs text-gray-400 font-normal">(Meta: 7%)</span> <i class="fa-solid fa-arrow-down arrow-down"></i></span>
+</li>
+<li class="flex justify-between items-center pb-2 border-b">
+<span>Encerramento:</span>
+<span class="font-bold text-right">422</span>
+</li>
+</ul>
+<div class="mt-4 bg-gray-50 p-3 rounded-lg text-xs space-y-1">
+<p><strong>Ranking Operacional:</strong> 2º Lugar (temos 3 prestadores)</p>
+<p><strong>Ranking Performance do mês:</strong> 1º lugar</p>
+<p><strong>Ranking geral da região:</strong> 2º lugar</p>
+</div>
+</div>
+</div>
+ 
+<div class="bg-yellow-50 p-5 rounded-2xl border border-yellow-200 text-sm text-gray-800">
+<h4 class="font-bold mb-2">Obs:</h4>
+<ul class="list-none space-y-2">
+<li><strong>(i)</strong> Número total encerramento maio: 1455</li>
+<li><strong>(ii)</strong> Maio 2026: No ranking do mês, ficamos em 6º lugar operacional e 3º lugar performance;</li>
+<li><strong>(iii)</strong> No acumulado do ano de 2026: 6º lugar operacional e 2º lugar performance;</li>
+</ul>
+</div>
+ 
+<!-- INDICADORES OPERACIONAIS -->
+<div class="mt-8">
+<h3 class="text-xl font-bold text-gray-800 mb-4 border-l-4 border-indigo-500 pl-3">Indicadores Operacionais</h3>
+<div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-xs text-left">
+<thead class="bg-slate-50 text-gray-600 font-bold border-b border-gray-200">
+<tr>
+<th class="px-3 py-3">Process Stage</th>
+<th class="px-3 py-3">ID KPI</th>
+<th class="px-2 py-3 text-center">Value</th>
+<th class="px-2 py-3 text-center">Target</th>
+<th class="px-2 py-3 text-center">Score</th>
+<th class="px-2 py-3 text-center">Score Band</th>
+<th class="px-2 py-3 text-center">Score * Weighted KPI</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-100">
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">closureRate</td>
+<td class="px-3 py-2 text-gray-600 align-top">closureRate (taxa de encerramento)</td>
+<td class="px-2 py-2 text-center align-top">66.0%</td>
+<td class="px-2 py-2 text-center align-top">69.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">750</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-green-500 shadow-sm" title="Verde"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">150</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">intake (cadastro)</td>
+<td class="px-3 py-2 text-gray-600 align-top">judicial_secrecy_lawsuit_acceptance</td>
+<td class="px-2 py-2 text-center align-top">100.0%</td>
+<td class="px-2 py-2 text-center align-top">100.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">1,000</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-purple-600 shadow-sm" title="Roxo"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">100</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">intake (cadastro)</td>
+<td class="px-3 py-2 text-gray-600 align-top">lawsuit_acceptance (aceite da ação)</td>
+<td class="px-2 py-2 text-center align-top">87.5%</td>
+<td class="px-2 py-2 text-center align-top">95.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">250</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-orange-500 shadow-sm" title="Laranja"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">25</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">payment (pagamento)</td>
+<td class="px-3 py-2 text-gray-600 align-top">refused_payment (pagamento recusado)</td>
+<td class="px-2 py-2 text-center align-top">53.8%</td>
+<td class="px-2 py-2 text-center align-top">95.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Vermelha"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">payment (pagamento)</td>
+<td class="px-3 py-2 text-gray-600 align-top">reopening_payment (reabertura de pagto)</td>
+<td class="px-2 py-2 text-center align-top">46.2%</td>
+<td class="px-2 py-2 text-center align-top">95.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Vermelha"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">settlement (acordo)</td>
+<td class="px-3 py-2 text-gray-600 align-top">post_settlement_status (status pós-acordo)</td>
+<td class="px-2 py-2 text-center align-top">33.6%</td>
+<td class="px-2 py-2 text-center align-top">95.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Vermelha"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">settlement (acordo)</td>
+<td class="px-3 py-2 text-gray-600 align-top">settlement_negotiation (negociação acordo)</td>
+<td class="px-2 py-2 text-center align-top">69.2%</td>
+<td class="px-2 py-2 text-center align-top">95.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">0</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-red-600 shadow-sm" title="Vermelha"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">0</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-3 py-2 font-medium text-gray-800 align-top">strategy (estratégia)</td>
+<td class="px-3 py-2 text-gray-600 align-top">external_lawfirm_strategy</td>
+<td class="px-2 py-2 text-center align-top">95.3%</td>
+<td class="px-2 py-2 text-center align-top">100.0%</td>
+<td class="px-2 py-2 text-center font-medium align-top">750</td>
+<td class="px-2 py-2 text-center align-top"><span class="inline-block w-4 h-4 rounded-full bg-green-500 shadow-sm" title="Verde"></span></td>
+<td class="px-2 py-2 text-center font-medium text-blue-600 align-top">150</td>
+</tr>
+</tbody>
+<tfoot class="bg-slate-100 font-bold text-gray-800 border-t-2 border-gray-200">
+<tr>
+<td class="px-3 py-3 uppercase" colspan="2">Total</td>
+<td class="px-2 py-3 text-center">69.0%</td>
+<td class="px-2 py-3 text-center">93.0%</td>
+<td class="px-2 py-3 text-center text-blue-700">343.75</td>
+<td class="px-2 py-3 text-center"></td>
+<td class="px-2 py-3 text-center text-blue-700">53.13</td>
+</tr>
+</tfoot>
+</table>
+</div>
+<div class="bg-indigo-50 p-5 border-t border-indigo-100 flex flex-col sm:flex-row justify-around items-center text-indigo-900 font-bold gap-2">
+<div class="flex items-center gap-2"><i class="fa-solid fa-trophy text-yellow-500"></i> Ranking operacional: <span class="text-xl">6º lugar</span></div>
+<div class="flex items-center gap-2"><i class="fa-solid fa-star text-indigo-500"></i> Score: <span class="text-xl">343.75</span></div>
+</div>
+</div>
+</div>
+</div>
+ 
+<!-- 3 E 4. OUTROS INDICADORES -->
+<div class="grid md:grid-cols-2 gap-6">
+<!-- Qualidade e Risco -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-red-500">
+<h3 class="font-bold text-lg mb-4 text-gray-800">3. Qualidade e Risco</h3>
+ 
+<div class="mb-4">
+<h4 class="text-xs font-bold uppercase text-gray-500 border-b pb-1 mb-2">Prejuízos Processuais / Operacionais</h4>
+<p class="text-sm"><span class="font-semibold text-gray-600">Ocorrências:</span> não tivemos</p>
+</div>
+ 
+<div class="mb-4">
+<h4 class="text-xs font-bold uppercase text-gray-500 border-b pb-1 mb-2">Pagamentos Recebidos Em Atraso</h4>
+<p class="text-sm">Nota de março no valor de R$ 608k foi paga apenas no dia 01/06.</p>
+</div>
+</div>
+ 
+<!-- Gestão e Pessoas -->
+<div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-purple-500">
+<h3 class="font-bold text-lg mb-4 text-gray-800">4. Gestão da Operação e Pessoas</h3>
+ 
+<div>
+<h4 class="text-xs font-bold uppercase text-gray-500 border-b pb-1 mb-2">Progressões</h4>
+<ul class="space-y-3">
+<li class="bg-purple-50 p-2 rounded text-sm">
+<span class="block font-bold text-purple-900">Advogado: HMA e JMJ</span>
+<span class="block text-purple-700">Nível: JR 2</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+ 
+</div>
+</section>
+ 
+</main>
+ 
+<footer class="bg-white border-t border-gray-100 py-8">
+<div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-gray-400 text-xs">
+<p>&copy; 2026 - Relatório RAR Coordenação - AESI</p>
+<p class="mt-2 md:mt-0 font-bold">CONFIDENCIAL</p>
+</div>
+</footer>
+ 
+<script>
+function showSection(sectionId) {
+// Esconde todas as seções
+document.querySelectorAll('.content-section').forEach(section => {
+section.classList.remove('active');
+});
+ 
+// Mostra a seção desejada
+const target = document.getElementById(sectionId);
+if (target) {
+target.classList.add('active');
+}
+ 
+// Atualiza os estilos das abas de navegação
+document.querySelectorAll('.nav-btn').forEach(btn => {
+btn.classList.remove('tab-active');
+});
+const activeBtn = document.getElementById('btn-' + sectionId);
+if (activeBtn) {
+activeBtn.classList.add('tab-active');
+}
+ 
+// Rola suavemente para o topo ao trocar de aba
+window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
